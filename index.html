@@ -1,0 +1,79 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Tone.js Synth Loop Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!--
+        Load Tone.js from the official CDN.
+        This gives access to all classes like Tone.Synth, Tone.Transport, etc.
+        (Make sure your internet connection is active when running this file.)
+    -->
+    <script src="https://unpkg.com/tone"></script>
+
+    <!--
+        Load your custom JavaScript file.
+        This file contains all the synth creation, loops, and scheduling logic.
+        The "type=module" attribute allows modern JS syntax like import/export if needed.
+    -->
+    <script type="module" src="toneStuff.js"></script>
+
+    <style>
+        /* Very simple styling for clarity */
+        body {
+            font-family: sans-serif;
+            padding: 2em;
+            background-color: #f4f4f4;
+            color: #222;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 1.5em;
+        }
+
+        button {
+            font-size: 1.2em;
+            padding: 1em 2em;
+            border: none;
+            border-radius: 0.5em;
+            background-color: #007acc;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        button:hover {
+            background-color: #005ea0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Tone.js Synth Loop Demo</h1>
+
+    <!--
+        The only interactive element on the page.
+        Clicking this button will call playLoops() in toneStuff.js.
+
+        IMPORTANT: Browsers require a user interaction (like a click)
+        before starting an AudioContext. Tone.js handles this automatically,
+        but your students should understand that the click "unlocks" audio playback.
+    -->
+    <button id="startButton">Click to Start Loops</button>
+
+    <!--
+        Optional explanation area for your students.
+        You can uncomment and use this if you want to give more info in the browser.
+    -->
+    <!--
+    <p>
+        When you click the button, multiple synths will start looping at different
+        rhythmic offsets through a shared distortion effect. The tempo begins at
+        30 BPM and ramps to 800 BPM over 8 measures before stopping automatically
+        after 20 measures.
+    </p>
+    -->
+</body>
+</html>
